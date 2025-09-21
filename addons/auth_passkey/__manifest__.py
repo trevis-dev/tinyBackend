@@ -13,10 +13,6 @@ When a user logs in with a Passkey, MFA will not be required.
     'depends': ['base_setup', 'web'],
     'auto_install': True,
     'data': [
-        'views/auth_passkey_key_views.xml',
-        'views/auth_passkey_login_templates.xml',
-        'views/res_users_identitycheck_views.xml',
-        'views/res_users_views.xml',
         'security/ir.model.access.csv',
         'security/security.xml',
     ],

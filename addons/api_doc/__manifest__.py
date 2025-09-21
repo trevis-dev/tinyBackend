@@ -15,7 +15,6 @@ the methods over HTTP, with examples in various programming languages.
     'auto_install': True,
     'data': [
         'security/res_groups.xml',
-        'views/docclient.xml',
     ],
     'assets': {
         'api_doc.assets': [

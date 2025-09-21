@@ -4,7 +4,6 @@
     'category': 'Hidden/Tools',
     'auto_install': True,
     'data': [
-        'views/signup_templates.xml',
     ],
     'assets': {
         'web.assets_frontend': [

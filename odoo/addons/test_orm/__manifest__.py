@@ -8,7 +8,6 @@
     'data': [
         'security/ir.model.access.csv',
         'security/test_orm_security.xml',
-        'views/test_orm_views.xml',
         'data/test_orm_data.xml',
     ],
     'assets': {

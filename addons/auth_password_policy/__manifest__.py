@@ -5,8 +5,6 @@
     'depends': ['base_setup', 'web'],
     'data': [
         'data/defaults.xml',
-        'views/res_users.xml',
-        'views/res_config_settings_views.xml',
     ],
     'assets': {
         'web.assets_backend': [

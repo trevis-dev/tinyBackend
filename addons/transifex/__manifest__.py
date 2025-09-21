@@ -22,7 +22,6 @@ project.
         """,
     'data': [
         'data/transifex_data.xml',
-        'views/code_translation_views.xml',
         'security/ir.model.access.csv'
     ],
     'assets': {
