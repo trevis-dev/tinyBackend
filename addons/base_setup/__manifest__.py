@@ -15,11 +15,6 @@ Shows you a list of applications features to install from.
     'data': [
         'data/base_setup_data.xml',
         ],
-    'assets': {
-        'web.assets_backend': [
-            'base_setup/static/src/views/**/*',
-        ],
-    },
     'auto_install': True,
     'installable': True,
 

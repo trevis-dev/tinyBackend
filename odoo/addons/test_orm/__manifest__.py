@@ -10,12 +10,6 @@
         'security/test_orm_security.xml',
         'data/test_orm_data.xml',
     ],
-    'assets': {
-        'web.assets_tests': [
-            'test_orm/static/tests/tours/constraint.js',
-            'test_orm/static/tests/tours/x2many.js',
-        ],
-    },
     'author': 'Odoo S.A.',
     'license': 'LGPL-3',
 }

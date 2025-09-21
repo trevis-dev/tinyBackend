@@ -22,14 +22,6 @@ can setup API keys to replace their main password.
         'security/ir.model.access.csv',
         'data/ir_action_data.xml',
     ],
-    'assets': {
-        'web.assets_tests': [
-            'auth_totp/static/tests/**/*',
-        ],
-        'web.assets_backend': [
-            'auth_totp/static/src/**/*',
-        ],
-    },
     'author': 'Odoo S.A.',
     'license': 'LGPL-3',
 }

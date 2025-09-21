@@ -16,11 +16,6 @@ for customization purpose.
     'data': [
         'security/ir.model.access.csv',
     ],
-    'assets': {
-        'web.assets_backend': [
-            'base_import_module/static/src/**/*',
-        ]
-    },
     'author': 'Odoo S.A.',
     'license': 'LGPL-3',
 }

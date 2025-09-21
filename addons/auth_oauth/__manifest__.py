@@ -13,11 +13,6 @@ Allow users to login through OAuth2 Provider.
         'data/auth_oauth_data.xml',
         'security/ir.model.access.csv',
     ],
-    'assets': {
-        'web.assets_frontend': [
-            'auth_oauth/static/**/*',
-        ],
-    },
     'author': 'Odoo S.A.',
     'license': 'LGPL-3',
 }

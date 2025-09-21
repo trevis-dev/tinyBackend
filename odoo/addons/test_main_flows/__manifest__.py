@@ -12,12 +12,6 @@ It will install some main apps and will try to execute the most important action
     'installable': True,
     'post_init_hook': '_auto_install_enterprise_dependencies',
     'data': ['models/ir.model.access.csv'],
-    'assets': {
-        'web.assets_tests': [
-            # inside .
-            'test_main_flows/static/tests/tours/*.js',
-        ],
-    },
     'author': 'Odoo S.A.',
     'license': 'LGPL-3',
 }
