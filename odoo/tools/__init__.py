@@ -4,6 +4,7 @@
 from . import constants
 from . import urls
 from .parse_version import parse_version
+from .phone_validation import phone_parse, phone_format, phone_get_country_code_for_number, phone_get_region_data_for_number
 from .cache import ormcache, ormcache_context
 from .config import config
 from .float_utils import float_compare, float_is_zero, float_repr, float_round, float_split, float_split_str
